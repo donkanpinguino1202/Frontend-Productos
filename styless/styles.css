@@ -1,0 +1,87 @@
+body{
+    font-family: Arial;
+    background: darkcyan;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    background: darkcyan;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+h1{
+    text-align: center;
+    color: blue;
+}
+
+.busqueda{ 
+    display: flex; gap: 10px; 
+    margin-bottom: 15px; 
+} 
+    
+.busqueda input{ 
+    flex: 1; 
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input{
+    padding: 10px;
+    border: 1px solid darkgreen;
+    border-radius: 10px;
+    outline: none;
+}
+
+input:focus{
+    border: 2px solid green;
+}
+
+button{
+    padding: 10px;
+    background: green;
+    color: black;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover{
+    background: darkgreen;
+}
+
+.botones{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.botones button{
+    flex: 1;
+}
+
+table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+th{
+    background: darkgreen;
+    color: black;
+}
+
+th, td{
+    border: 1px solid darkgreen;
+    padding: 10px;
+    text-align: center;
+}

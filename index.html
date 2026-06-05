@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    <link rel="stylesheet" href="styless/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PRODUCTOS</h1>
+        <div class="busqueda"> 
+            <input type="number" id="buscarCodigo" placeholder="Buscar por ID"> 
+            <button type="button" onclick="buscarProducto()"> Buscar </button> 
+        </div>
+            
+        <form id="formulario">
+            <input type="text" id="codigo" placeholder="Código">
+            <input type="text" id="nombre" placeholder="Nombre">
+            <input type="text" id="descripcion" placeholder="Descripción">
+            <input type="number" id="precio" placeholder="Precio">
+            <input type="number" id="cantidad" placeholder="Cantidad">
+            <input type="text" id="estado" placeholder="Estado">
+            
+            <div class="botones">
+            <button type="submit"> Guardar</button> 
+            <button type="button" id="btnActualizar">Actualizar</button> 
+            <button type="button" id="btnEliminar"> Eliminar </button> 
+        </div>
+    </form>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Código</th>
+                <th>Nombre</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+                <th>Cantidad</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+    </table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
